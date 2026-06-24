@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Environment secrets — NEVER commit
+.env
+backend/.env
+
+# Build artifacts
+frontend/dist/
+backend/artifacts/
+backend/cache/
+
+# ML model weights (generate via train.py; not tracked in git)
+backend/ml_model/model/
+
+# Misc
+.DS_Store
+*.log

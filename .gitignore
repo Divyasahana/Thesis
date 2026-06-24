@@ -1,0 +1,138 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+.python-version
+
+# =========================
+# Node.js
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.pnpm-store/
+
+# =========================
+# Datasets (all formats)
+# =========================
+dataset/
+datasets/
+data/
+Data/
+challenge2019/
+
+*.csv
+*.tsv
+*.psv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.pickle
+*.pkl
+*.joblib
+
+# Images / Medical Data
+*.dcm
+*.nii
+*.nii.gz
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# =========================
+# Model Files
+# =========================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.h5
+*.keras
+*.tflite
+*.sav
+
+models/
+checkpoints/
+weights/
+runs/
+
+# =========================
+# IDE Files
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude / Cursor / AI tools
+.claude/
+.cursor/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Build & Cache
+# =========================
+build/
+dist/
+.cache/
+.pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Secrets
+# =========================
+.env
+.env.*
+*.env
+secret*
+credentials*
+apikey*
+token*
